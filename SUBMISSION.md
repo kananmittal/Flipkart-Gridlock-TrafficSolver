@@ -24,18 +24,18 @@ Political rallies, festivals, sports, construction and sudden gatherings cause l
 | Accident self-excitation | Hawkes branching ratio **0.31** |
 
 ## Links
-- **GitHub repo:** https://github.com/Hrithikkraj/traffic-event-simulator/tree/kanan-dev
-- **Pitch deck (PDF):** https://github.com/Hrithikkraj/traffic-event-simulator/blob/kanan-dev/Gridlock_Pitch_Deck.pdf
-- **Pitch deck (PPTX):** https://github.com/Hrithikkraj/traffic-event-simulator/blob/kanan-dev/Gridlock_Pitch_Deck.pptx
-- **Demo video:** https://github.com/Hrithikkraj/traffic-event-simulator/blob/kanan-dev/Gridlock_Demo.mp4
-  *(plays inline on GitHub; for a clean embeddable URL, also upload to YouTube → Unlisted)*
-- **Live app:** deploy in 2 minutes (below), then paste the `…streamlit.app` URL here: `__________`
+- **GitHub repo:** https://github.com/kananmittal/Flipkart-Gridlock-TrafficSolver
+- **Live app:** https://trafficsolvers-flipkartgridlock.streamlit.app  *(live after deploy)*
+- **Pitch deck (PDF):** https://github.com/kananmittal/Flipkart-Gridlock-TrafficSolver/blob/main/Gridlock_Pitch_Deck.pdf
+- **Pitch deck (PPTX):** https://github.com/kananmittal/Flipkart-Gridlock-TrafficSolver/blob/main/Gridlock_Pitch_Deck.pptx
+- **Demo video:** https://github.com/kananmittal/Flipkart-Gridlock-TrafficSolver/blob/main/Gridlock_Demo.mp4
+  *(plays inline on GitHub; for an embeddable URL, also upload to YouTube → Unlisted)*
 
 ## Deploy the live app (Streamlit Community Cloud — free)
-1. Go to https://share.streamlit.io → **New app**.
-2. Repo `Hrithikkraj/traffic-event-simulator`, branch `kanan-dev`, main file `src/app.py`.
-3. **Advanced settings → Python 3.12** (the committed model pickles require it).
-4. Deploy. `requirements.txt` + `packages.txt` are already set; pre-built model artifacts are committed, so it boots without retraining.
+1. Go to https://share.streamlit.io → **New app** → **paste this GitHub URL**:
+   `https://github.com/kananmittal/Flipkart-Gridlock-TrafficSolver/blob/main/src/app.py`
+2. **Advanced settings → Python 3.12** (the committed model pickles require it).
+3. Deploy. `requirements.txt` + `packages.txt` are already set; pre-built model artifacts are committed, so it boots without retraining.
 
 ## Run locally
 ```bash
